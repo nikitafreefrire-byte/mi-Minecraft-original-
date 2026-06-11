@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft 3D Realista</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <h1>Minecraft 3D en el Navegador</h1>
+    <canvas id="lienzoJuego" width="800" height="600"></canvas>
+    <div id="ui">
+        <p>Controles: Usa el mouse para rotar el mundo (Prueba de renderizado 3D)</p>
+        <button id="btnNoche">Forzar Noche</button>
+        <button id="btnDia">Forzar Día</button>
+        <p>Hora: <span id="horaDelDia">Día</span></p>
+    </div>
+    <script src="juego.js"></script>
+</body>
+</html>

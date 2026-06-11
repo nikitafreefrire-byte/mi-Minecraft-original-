@@ -1,0 +1,39 @@
+body {
+    background-color: #f0f0f0;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+#lienzoJuego {
+    border: 3px solid #555;
+    background-color: #87CEEB; /* Cielo azul por defecto */
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    image-rendering: pixelated; /* Mantener píxeles nítidos */
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+}
+
+#ui {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    width: 800px;
+    text-align: center;
+}
+
+button {
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+}
